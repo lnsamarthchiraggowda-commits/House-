@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA | Secure House Tax Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">⌂</span><span>NEXORA<small>PROPERTY TAX PORTAL</small></span></a><span class="secure">🔒 Secure Citizen Services</span></header>
+<main class="shell">
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow">MUNICIPAL DIGITAL SERVICES</div><h1>Property tax.<br><em>Simplified.</em></h1><p>Access property tax services securely, verify your identity, and manage your payments in one place.</p><div class="trust"><span>✓ Citizen-first services</span><span>✓ Secure demo access</span><span>✓ Mobile-friendly</span></div></div>
+<div class="panel" id="authPanel">
+<div class="tabs"><button class="tab active" data-tab="login">Citizen Login</button><button class="tab" data-tab="register">Create Account</button></div>
+<form id="loginForm" class="form">
+<h2>Welcome back</h2><p class="muted">Sign in to access your property tax dashboard.</p>
+<label>Email address</label><input id="loginEmail" type="email" placeholder="you@example.com" required>
+<label>Password</label><div class="password"><input id="loginPassword" type="password" placeholder="Enter password" required minlength="8"><button type="button" class="toggle" data-target="loginPassword">Show</button></div>
+<div class="row-between"><label class="check"><input type="checkbox" id="remember"> Remember me</label><a href="#" id="forgot">Forgot password?</a></div>
+<button class="primary" type="submit">Sign in securely <span>→</span></button><div class="or">OR</div><button type="button" class="secondary" id="demoLogin">Continue with demo account</button>
+<div class="fine">Demo only: this static site does not authenticate against a real server.</div>
+</form>
+<form id="registerForm" class="form hidden">
+<h2>Create citizen account</h2><p class="muted">Register to manage your property tax details.</p>
+<label>Full name</label><input id="regName" placeholder="Full name" required>
+<label>Email address</label><input id="regEmail" type="email" placeholder="you@example.com" required>
+<label>Identity proof type</label><select id="proofType" required><option value="">Choose proof type</option><option>Aadhaar (demo selection only)</option><option>Voter ID (demo selection only)</option><option>Driving Licence (demo selection only)</option><option>Other government ID (demo selection only)</option></select>
+<div class="notice">For this demo, do not enter any real identity number or upload identity documents. Identity proof selection is illustrative only.</div>
+<label>Create password (8+ characters)</label><div class="password"><input id="regPassword" type="password" minlength="8" required placeholder="Create a strong password"><button type="button" class="toggle" data-target="regPassword">Show</button></div>
+<label>Confirm password</label><input id="regConfirm" type="password" minlength="8" required placeholder="Re-enter password">
+<label class="check terms"><input type="checkbox" required> I agree to the demo terms and privacy notice.</label>
+<button class="primary" type="submit">Create account <span>→</span></button>
+<div class="fine">Registration is stored only in this browser for demonstration. Do not use real personal information.</div>
+</form>
+</div></section>
+<section class="services"><div><div class="eyebrow">PORTAL SERVICES</div><h2>Everything you need, in one place.</h2></div><div class="service-grid"><article><div class="ico">▤</div><h3>Property Details</h3><p>View property information and assessment details.</p></article><article><div class="ico">₹</div><h3>Tax Payments</h3><p>Review dues and explore the payment flow.</p></article><article><div class="ico">✓</div><h3>Receipts</h3><p>Access payment receipts in your dashboard demo.</p></article></div></section>
+<footer>© 2026 NEXORA Property Tax Portal <span>Student project demonstration · Not a government website</span></footer>
+</main>
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="closeModal">×</button><div class="ico">✉</div><h2>Reset password</h2><p class="muted">Enter your account email. Demo mode will show a confirmation only.</p><form id="resetForm"><input id="resetEmail" type="email" placeholder="you@example.com" required><button class="primary">Continue</button></form><p id="resetMessage" class="muted"></p></div></div>
+<script src="app.js"></script>
+</body></html>
